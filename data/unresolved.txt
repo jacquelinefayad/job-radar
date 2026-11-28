@@ -1,0 +1,9 @@
+Etsy,etsy
+Warby Parker,warbyparker
+Marqeta,marqeta
+Chainalysis,chainalysis
+Klarna,klarna
+Bilt Rewards,biltrewards
+Dataminr,dataminr
+Rippling,rippling
+Hinge Health,hingehealth

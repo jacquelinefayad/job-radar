@@ -1,0 +1,406 @@
+# New matching jobs, 2026-11-28
+
+First run: this is the full current backlog, not just new postings.
+
+400 new jobs across 63 companies (9 feeds not found).
+
+- **Adyen**: [Senior Strategy & Operations Manager - Revenue Optimization](https://job-boards.greenhouse.io/adyen/jobs/8113927) | Amsterdam; Chicago; New York | $160,000-$160,000
+- **Adyen**: [Strategy & Program Manager](https://job-boards.greenhouse.io/adyen/jobs/8325581) | New York | $145,000-$180,000
+- **Affirm**: [Analytics Lead, Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8011130003) | Remote US | $164,000-$245,000
+- **Affirm**: [Group Product Manager - Zero to One Labs](https://job-boards.greenhouse.io/affirm/jobs/8041930003) | Remote US | $236,000-$325,000
+- **Affirm**: [Quantitative Analytics Manager, Affirm Bank Machine Learning & Model Governance](https://job-boards.greenhouse.io/affirm/jobs/7819441003) | Remote US | $195,000-$280,000
+- **Affirm**: [Senior Product Manager, 1: Many Merchant Growth](https://job-boards.greenhouse.io/affirm/jobs/7818068003) | Remote US | $173,000-$255,000
+- **Affirm**: [Senior Product Manager, Checkout](https://job-boards.greenhouse.io/affirm/jobs/7929523003) | Remote US | $173,000-$255,000
+- **Affirm**: [Senior Product Manager, Consumer Payments](https://job-boards.greenhouse.io/affirm/jobs/8009663003) | Remote US | $173,000-$255,000
+- **Affirm**: [Senior Product Manager, Credit & Pricing](https://job-boards.greenhouse.io/affirm/jobs/7773691003) | Remote US | $173,000-$255,000
+- **Affirm**: [Senior Program Manager I](https://job-boards.greenhouse.io/affirm/jobs/8012093003) | Remote US | $146,000-$225,000
+- **Anthropic**: [Commercialization Program Manager](https://job-boards.greenhouse.io/anthropic/jobs/5398328008) | New York City, NY; San Francisco, CA; Seattle, WA | $190,000-$300,000
+- **Anthropic**: [Compute Capacity Strategy & Operations](https://job-boards.greenhouse.io/anthropic/jobs/5485582008) | San Francisco, CA | New York City, NY | $290,000-$320,000
+- **Anthropic**: [Customer Program Manager, Executive Briefings](https://job-boards.greenhouse.io/anthropic/jobs/5449415008) | San Francisco, CA | New York City, NY | $255,000-$320,000
+- **Anthropic**: [GTM Strategy & Operations Business Partner](https://job-boards.greenhouse.io/anthropic/jobs/5485591008) | San Francisco, CA | New York City, NY | Washington, DC | $270,000-$310,000
+- **Anthropic**: [GTM Strategy & Operations, Frontier](https://job-boards.greenhouse.io/anthropic/jobs/5390952008) | San Francisco, CA | New York City, NY | Seattle, WA | $190,000-$270,000
+- **Anthropic**: [GTM Strategy & Operations - Strategic Planning](https://job-boards.greenhouse.io/anthropic/jobs/5481842008) | New York City, NY; San Francisco, CA | New York City, NY | $190,000-$270,000
+- **Anthropic**: [Marketing Analytics Lead, Enterprise Marketing](https://job-boards.greenhouse.io/anthropic/jobs/5434145008) | San Francisco, CA | New York City, NY | $255,000-$320,000
+- **Anthropic**: [Partner Support Operations Lead](https://job-boards.greenhouse.io/anthropic/jobs/5453322008) | San Francisco, CA | New York City, NY | $215,000-$300,000
+- **Anthropic**: [Policy Program Manager, Safeguards Regulatory ](https://job-boards.greenhouse.io/anthropic/jobs/5453564008) | San Francisco, CA | New York City, NY | Washington, DC | $245,000-$285,000
+- **Anthropic**: [Product Manager, Claude Marketplace](https://job-boards.greenhouse.io/anthropic/jobs/5457043008) | San Francisco, CA | New York City, NY | $305,000-$385,000
+- **Anthropic**: [Product Manager, Claude Science](https://job-boards.greenhouse.io/anthropic/jobs/5394887008) | San Francisco, CA | New York City, NY | Seattle, WA | $305,000-$385,000
+- **Anthropic**: [Product Manager, Enterprise Privacy](https://job-boards.greenhouse.io/anthropic/jobs/5434369008) | San Francisco, CA | New York City, NY | $305,000-$385,000
+- **Anthropic**: [Product Manager, Safe Access](https://job-boards.greenhouse.io/anthropic/jobs/5428898008) | San Francisco, CA | New York City, NY | $305,000-$385,000
+- **Anthropic**: [Product Manager, Safeguards (Generalist) ](https://job-boards.greenhouse.io/anthropic/jobs/5400720008) | San Francisco, CA | New York City, NY | $385,000-$460,000
+- **Anthropic**: [Product Manager, Seller Experience ](https://job-boards.greenhouse.io/anthropic/jobs/5477601008) | San Francisco, CA | New York City, NY | $305,000-$385,000
+- **Anthropic**: [Program Manager, Cloud Partners](https://job-boards.greenhouse.io/anthropic/jobs/5491573008) | San Francisco, CA | New York City, NY | $255,000-$320,000
+- **Anthropic**: [Resale Operations Lead](https://job-boards.greenhouse.io/anthropic/jobs/5468548008) | San Francisco, CA | New York City, NY | $215,000-$300,000
+- **Anthropic**: [Research Product Manager, Labs](https://job-boards.greenhouse.io/anthropic/jobs/5096878008) | San Francisco, CA | New York City, NY | $385,000-$460,000
+- **Anthropic**: [Technical Program Manager, Agent Safety & Security ](https://job-boards.greenhouse.io/anthropic/jobs/5460216008) | San Francisco, CA | New York City, NY | $365,000-$435,000
+- **Anthropic**: [Technical Program Manager, Billing](https://job-boards.greenhouse.io/anthropic/jobs/5406817008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Compute ](https://job-boards.greenhouse.io/anthropic/jobs/5138044008) | San Francisco, CA | New York City, NY | Seattle, WA | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Corporate Engineering](https://job-boards.greenhouse.io/anthropic/jobs/5453548008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Data Center Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5013743008) | San Francisco, CA | New York City, NY | Seattle, WA | $365,000-$435,000
+- **Anthropic**: [Technical Program Manager, Enterprise Commerce](https://job-boards.greenhouse.io/anthropic/jobs/5301958008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Enterprise Readiness](https://job-boards.greenhouse.io/anthropic/jobs/5413314008) | San Francisco, CA | New York City, NY | $365,000-$435,000
+- **Anthropic**: [Technical Program Manager, External Evaluators](https://job-boards.greenhouse.io/anthropic/jobs/5479122008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Inference](https://job-boards.greenhouse.io/anthropic/jobs/5453262008) | San Francisco, CA | New York City, NY | Seattle, WA | $290,000-$435,000
+- **Anthropic**: [Technical Program Manager, Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5111783008) | San Francisco, CA | New York City, NY | Seattle, WA | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5439391008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Life Sciences Research (Genetic Medicine)](https://job-boards.greenhouse.io/anthropic/jobs/5481980008) | Boston, MA; San Francisco, CA | New York City, NY | Seattle, WA | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Pacing](https://job-boards.greenhouse.io/anthropic/jobs/5479135008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Research](https://job-boards.greenhouse.io/anthropic/jobs/5203545008) | San Francisco, CA | New York City, NY | $365,000-$435,000
+- **Anthropic**: [Technical Program Manager, RL Research](https://job-boards.greenhouse.io/anthropic/jobs/5380327008) | San Francisco, CA | New York City, NY | $365,000-$435,000
+- **Anthropic**: [Technical Program Manager, Safeguards (Infrastructure & Evals)](https://job-boards.greenhouse.io/anthropic/jobs/5108695008) | San Francisco, CA | New York City, NY | Seattle, WA | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, Science Strategy & Communications](https://job-boards.greenhouse.io/anthropic/jobs/5455454008) | San Francisco, CA | New York City, NY | $365,000-$435,000
+- **Anthropic**: [Technical Program Manager, Security](https://job-boards.greenhouse.io/anthropic/jobs/4989788008) | San Francisco, CA | New York City, NY | Seattle, WA | $290,000-$365,000
+- **Anthropic**: [Technical Program Manager, SOX Compliance](https://job-boards.greenhouse.io/anthropic/jobs/5453550008) | San Francisco, CA | New York City, NY | $290,000-$365,000
+- **Asana**: [Partner Program Operations Manager](https://www.asana.com/jobs/apply/8383870?gh_jid=8383870) | New York City | $150,000-$165,000
+- **Attentive**: [Chief of Staff, CEO](https://job-boards.greenhouse.io/attentive/jobs/4480576009) | New York, NY (Hybrid) | $200,000-$250,000
+- **Attentive**: [Lead Product Manager, Agentic Integrations Platform](https://job-boards.greenhouse.io/attentive/jobs/4507440009) | New York, NY (Hybrid) | $212,000-$265,000
+- **Attentive**: [Lead Product Manager, Identity & First-Party Data ](https://job-boards.greenhouse.io/attentive/jobs/4163560009) | New York, NY (Hybrid) | $212,000-$265,000
+- **Attentive**: [Lead Product Manager, Marketing Agent (Cross-Platform)](https://job-boards.greenhouse.io/attentive/jobs/4505506009) | New York, NY (Hybrid) | $212,000-$265,000
+- **Attentive**: [Senior Product Manager, Targeting](https://job-boards.greenhouse.io/attentive/jobs/4473284009) | New York, NY (Hybrid) | $175,000-$219,000
+- **Betterment**: [Program Manager, GTM Systems & Tooling](https://www.betterment.com/careers/current-openings/job?gh_jid=8078059&gh_jid=8078059) | Betterment HQ - New York City | $125,000-$145,000
+- **Betterment**: [Senior Product Manager, Marketing Enablement](https://www.betterment.com/careers/current-openings/job?gh_jid=8231561&gh_jid=8231561) | Betterment HQ - New York City | $145,000-$170,000
+- **Betterment**: [Sr. Product Manager, Advisor Experience](https://www.betterment.com/careers/current-openings/job?gh_jid=8400644&gh_jid=8400644) | Betterment HQ - New York City | $145,000-$170,000
+- **Braze**: [Lead Product Manager, Banners & Content Cards](https://job-boards.greenhouse.io/braze/jobs/8193400) | New York City | $169,000-$296,000
+- **Braze**: [Partner Program Manager, Technology ](https://job-boards.greenhouse.io/braze/jobs/8386128) | New York City | $96,000-$173,000
+- **Braze**: [Program Manager, Partnerships](https://job-boards.greenhouse.io/braze/jobs/8315083) | New York City | $96,000-$173,000
+- **Brex**: [Senior Product Manager, Expenses](https://www.brex.com/careers/8959595002?gh_jid=8959595002) | New York, New York, United States | $184,000-$230,000
+- **Brex**: [Senior Product Manager, Travel](https://www.brex.com/careers/8659251002?gh_jid=8659251002) | New York, New York, United States | $184,000-$230,000
+- **Carta**: [Loan Operations Manager](https://job-boards.greenhouse.io/carta/jobs/8046185003) | San Francisco, CA; New York, NY; Sandy, UT; Seattle, WA; Hamilton, NJ; Dallas, TX | $130,000-$217,000
+- **Chime**: [Incident Operations Manager](https://boards.greenhouse.io/chime/jobs/8868950002?gh_jid=8868950002) | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | $123,000-$170,000
+- **Chime**: [Product Manager, App Experience and Platform](https://boards.greenhouse.io/chime/jobs/8802615002?gh_jid=8802615002) | New York, NY, USA; San Francisco, CA, USA | $142,000-$244,000
+- **Chime**: [Program Manager, OMX SOTO](https://boards.greenhouse.io/chime/jobs/8958817002?gh_jid=8958817002) | New York, NY, USA | $122,000-$160,000
+- **Cohere**: [Technical Program Manager, AI Delivery (Dammam)](https://jobs.ashbyhq.com/cohere/ab45a550-14a2-4a74-abfb-83688d4508c1) | Saudi Arabia (Remote) | pay not listed
+- **Coinbase**: [Business Operations, Senior Associate](https://www.coinbase.com/careers/positions/7980600?gh_jid=7980600) | Remote - USA | $148,000-$175,000
+- **Coinbase**: [Chief of Staff, CTO](https://www.coinbase.com/careers/positions/8393768?gh_jid=8393768) | Remote - USA | $212,000-$249,000
+- **Coinbase**: [Finance & Strategy Analyst, Product](https://www.coinbase.com/careers/positions/8250032?gh_jid=8250032) | Remote - USA | $130,000-$154,000
+- **Coinbase**: [Group Product Manager, AI Foundations](https://www.coinbase.com/careers/positions/8351165?gh_jid=8351165) | Remote - USA | $243,000-$286,000
+- **Coinbase**: [Group Product Manager, Compliance Automation](https://www.coinbase.com/careers/positions/7701642?gh_jid=7701642) | Remote - USA | $243,000-$286,000
+- **Coinbase**: [Group Product Manager, Core Infrastructure & Reliability](https://www.coinbase.com/careers/positions/7997785?gh_jid=7997785) | Remote - USA | $243,000-$286,000
+- **Coinbase**: [Group Product Manager, Customer Engagement & Experience](https://www.coinbase.com/careers/positions/8247881?gh_jid=8247881) | Remote - USA | $243,000-$286,000
+- **Coinbase**: [Group Product Manager, Money Movement](https://www.coinbase.com/careers/positions/8234060?gh_jid=8234060) | Remote - USA | $243,000-$286,000
+- **Coinbase**: [Operations Manager](https://www.coinbase.com/careers/positions/8239099?gh_jid=8239099) | Remote - Singapore | $239,000-$239,000
+- **Coinbase**: [Payments Infrastructure Product Manager](https://www.coinbase.com/careers/positions/8356838?gh_jid=8356838) | Remote - USA | $180,000-$212,000
+- **Coinbase**: [Product Manager II, Advanced Trade ](https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909) | Remote - USA | $180,000-$212,000
+- **Coinbase**: [Product Manager II, DeFi Borrow ](https://www.coinbase.com/careers/positions/8259870?gh_jid=8259870) | Remote - USA | $180,000-$212,000
+- **Coinbase**: [Product Manager II, Growth - Notifications ](https://www.coinbase.com/careers/positions/8204571?gh_jid=8204571) | Remote - USA | $180,000-$212,000
+- **Coinbase**: [Product Manager II, Payment Experiences](https://www.coinbase.com/careers/positions/8356842?gh_jid=8356842) | Remote - USA | $148,000-$171,000
+- **Coinbase**: [Product Manager II, Prime Onchain](https://www.coinbase.com/careers/positions/8396806?gh_jid=8396806) | Remote - USA | pay not listed
+- **Coinbase**: [Product Manager II, Wallets and DeFi ](https://www.coinbase.com/careers/positions/8311341?gh_jid=8311341) | Remote - USA | $180,000-$212,000
+- **Coinbase**: [Senior Enterprise Product Manager, FP&A](https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557) | Remote - USA | $148,000-$175,000
+- **Coinbase**: [Senior Product Manager, Payments](https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170) | Remote - USA | $207,000-$244,000
+- **Coinbase**: [Senior Product Manager, Payments & TRUST Network ](https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386) | Remote - USA | $207,000-$244,000
+- **Coinbase**: [Senior Product Manager, Risk](https://www.coinbase.com/careers/positions/8348406?gh_jid=8348406) | Remote - USA | $207,000-$244,000
+- **Coinbase**: [Senior Product Manager, Simple Trading](https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607) | Remote - USA | $218,000-$256,000
+- **Coinbase**: [Senior Product Manager, Workforce Management ](https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721) | Remote - USA | $180,000-$212,000
+- **Coinbase**: [Senior Product Manager, Workspace and Multi-User](https://www.coinbase.com/careers/positions/8148171?gh_jid=8148171) | Remote - USA | $207,000-$244,000
+- **Coinbase**: [Senior Strategic Program Lead](https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065) | Remote - USA | $130,000-$154,000
+- **Coinbase**: [Senior Strategic Program Manager](https://www.coinbase.com/careers/positions/8232211?gh_jid=8232211) | Remote - USA | $166,000-$195,000
+- **Databricks**: [Forward Deployed Program Lead](https://databricks.com/company/careers/open-positions/job?gh_jid=8913000002) | New York City, New York; San Francisco, California | $162,000-$223,000
+- **Datadog**: [Certification Program Lead](https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250) | New York, New York, USA | $255,000-$315,000
+- **Datadog**: [Certification Program Lead](https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469) | California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote | $255,000-$315,000
+- **Datadog**: [Compensation Program Manager](https://careers.datadoghq.com/detail/8238495/?gh_jid=8238495) | Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA | $143,000-$190,000
+- **Datadog**: [Group Product Manager - Code Security](https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006) | New York, New York, USA | $244,000-$305,000
+- **Datadog**: [GTM Strategy & Operations Senior Associate](https://careers.datadoghq.com/detail/8247250/?gh_jid=8247250) | New York, New York, USA | $129,000-$172,000
+- **Datadog**: [Immigration and Mobility Program Lead](https://careers.datadoghq.com/detail/8328266/?gh_jid=8328266) | New York, New York, USA | $139,000-$185,000
+- **Datadog**: [Product Operations Manager](https://careers.datadoghq.com/detail/8282552/?gh_jid=8282552) | New York, New York, USA | $131,000-$164,000
+- **Datadog**: [Senior Platform Product Manager - AI SDLC Trusted Throughput](https://careers.datadoghq.com/detail/7947683/?gh_jid=7947683) | New York, New York, USA | $192,000-$240,000
+- **Datadog**: [Senior Platform Product Manager, FinOps](https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413) | New York, New York, USA | $192,000-$240,000
+- **Datadog**: [Senior Product Manager - Agent Observability](https://careers.datadoghq.com/detail/8267546/?gh_jid=8267546) | New York, New York, USA | $192,000-$240,000
+- **Datadog**: [Senior Product Manager, Chat, Video, and Collaboration Integrations](https://careers.datadoghq.com/detail/8335047/?gh_jid=8335047) | New York, New York, USA | $192,000-$240,000
+- **Datadog**: [Senior Product Manager - Feature Flagging](https://careers.datadoghq.com/detail/8226275/?gh_jid=8226275) | New York, New York, USA | $192,000-$240,000
+- **Datadog**: [Senior Product Manager - Journey Monitoring](https://careers.datadoghq.com/detail/8115033/?gh_jid=8115033) | New York, New York, USA | $192,000-$240,000
+- **Datadog**: [Senior Technical Program Manager](https://careers.datadoghq.com/detail/8141670/?gh_jid=8141670) | New York, New York, USA | $184,000-$230,000
+- **Datadog**: [Technical Program Manager II](https://careers.datadoghq.com/detail/8144018/?gh_jid=8144018) | New York, New York, USA | $145,000-$182,000
+- **DoorDash**: [Associate Manager, AI Research Lab Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/7658934) | San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA; New York, NY | $136,000-$200,000
+- **DoorDash**: [Associate Manager, Digital Ordering - Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8259455) | New York, NY; San Francisco, CA; Los Angeles, CA; Denver, CO; Seattle, WA; Miami, FL; Chicago, IL; Boston, MA; Portland, OR; Austin, TX     | $105,000-$155,000
+- **DoorDash**: [Associate Manager, Marketing Product Operations, CRM Automation](https://job-boards.greenhouse.io/doordashusa/jobs/8333827) | New York, NY; San Francisco, CA; Los Angeles, CA; Sunnyvale, CA; Seattle, WA; Chicago, IL;  Austin, TX; Denver, CO; Atlanta, GA; Miami, FL; Boston, MA; Washington D.C. | $108,000-$160,000
+- **DoorDash**: [Associate Manager, Marketplace - Restaurant Growth Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8368010) | New York, NY | $105,000-$155,000
+- **DoorDash**: [Associate Manager, Merchant Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8261297) | New York, NY; San Francisco, CA; Tempe, AZ; Seattle, WA; Chicago, IL; Austin, TX; Denver, CO; Atlanta, GA | $105,000-$155,000
+- **DoorDash**: [Associate Manager, New Verticals - Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8092065) | New York, NY; San Francisco, CA; Los Angeles, CA; Seattle, WA; Tempe, AZ; Washington, D.C. | $105,000-$155,000
+- **DoorDash**: [Associate Manager, New Verticals - Convenience Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8004278) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Washington D.C.; Tempe, AZ; Chicago, IL | $105,000-$155,000
+- **DoorDash**: [Associate Manager, New Verticals - Fulfillment Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/8160170) | New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Seattle, WA; Tempe, AZ; Washington, D.C. | $105,000-$155,000
+- **DoorDash**: [Associate Manager, New Verticals - Grocery Merchant Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8240747) | New York, NY; San Francisco, CA; Chicago, IL; Seattle, WA; Los Angeles, CA; Washington, DC; Tempe, AZ; Mountain view, CA | $105,000-$155,000
+- **DoorDash**: [Associate Manager, New Verticals - In-Store AI Platform Strategy & Operations  ](https://job-boards.greenhouse.io/doordashusa/jobs/8350225) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Seattle, WA; Washington, DC; Chicago, IL; Tempe, AZ | $105,000-$155,000
+- **DoorDash**: [Associate Manager, New Verticals - Retail Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8056158) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Chicago, IL; Tempe, AZ; Denver, CO; Washington, DC | $105,000-$155,000
+- **DoorDash**: [Associate Manager, Product Strategy and Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8301438) | Los Angeles, CA; San Francisco, CA; New York, NY | $105,000-$155,000
+- **DoorDash**: [Associate Manager, Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8131068) | San Francisco, CA; Chicago, IL; New York, NY; Los Angeles, CA; United States - Remote | $105,000-$155,000
+- **DoorDash**: [Associate Manager, Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8162204) | San Francisco, CA; New York, NY; Seattle, WA; Miami, FL; Los Angeles, CA; Denver, CO; Washington D.C.; Tempe, AZ; Chicago, IL; Austin, TX | $105,000-$155,000
+- **DoorDash**: [Design Program Manager, Logistics](https://job-boards.greenhouse.io/doordashusa/jobs/8209943) | San Francisco, CA; Seattle, WA; New York, NY | $148,000-$218,000
+- **DoorDash**: [Manager, New Verticals - In-Store Data Platform Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8359599) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Seattle, WA; Washington, DC; Chicago, IL; Tempe, AZ | $136,000-$200,000
+- **DoorDash**: [Manager, New Verticals - Pharmacy Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/8353930) | New York, NY; San Francisco, CA | $136,000-$200,000
+- **DoorDash**: [Manager, New Verticals- Retail Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8279569) | New York, NY; San Francisco, CA; Seattle, WA; Chicago, IL | $136,000-$200,000
+- **DoorDash**: [Product Manager (Multiple Levels)](https://job-boards.greenhouse.io/doordashusa/jobs/5523275) | San Francisco, CA; Seattle, WA; New York, NY | $130,000-$285,000
+- **DoorDash**: [Regional Operations Manager - Drive (Parcel)](https://job-boards.greenhouse.io/doordashusa/jobs/8261844) | United States - Remote | $105,000-$155,000
+- **DoorDash**: [Research Operations Manager](https://job-boards.greenhouse.io/doordashusa/jobs/8356499) | San Francisco, CA ; Sunnyvale, CA; New York, NY | $208,000-$307,000
+- **DoorDash**: [Senior Associate - Strategy & Operations - Insurance](https://job-boards.greenhouse.io/doordashusa/jobs/8286890) | San Francisco, CA; Seattle, WA; Los Angeles, CA; Chicago, IL; Boston, MA; New York, NY | $105,000-$155,000
+- **DoorDash**: [Senior Manager, Dasher & Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402171) | New York City, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Seattle, WA | $170,000-$250,000
+- **DoorDash**: [Senior Manager, New Verticals - Fulfillment Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8374039) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Seattle, WA; Washington, DC; Chicago, IL; Tempe, AZ | $170,000-$250,000
+- **DoorDash**: [Senior Manager, New Verticals - Search Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8201605) | New York, NY;  San Francisco, CA; Seattle, WA; Los Angeles, CA;  Washington DC, Chicago , IL; Tempe, AZ | $170,000-$250,000
+- **DoorDash**: [Senior Manager, Strategy & Operations, DoorDash for Business  ](https://job-boards.greenhouse.io/doordashusa/jobs/8262815) | New York, NY | $170,000-$250,000
+- **DoorDash**: [Senior Product Manager, People Product](https://job-boards.greenhouse.io/doordashusa/jobs/8237757) | United States - Remote | $137,000-$202,000
+- **DoorDash**: [Senior Product Manager, Trust & Safety, Integrity and Fraud](https://job-boards.greenhouse.io/doordashusa/jobs/7071290) | San Francisco, CA; Seattle, WA; New York, NY; Chicago, IL | $159,000-$235,000
+- **Dropbox**: [GTM Program Manager](https://jobs.dropbox.com/listing/8356674?gh_jid=8356674) | Remote - US: Select locations | $112,000-$170,000
+- **Dropbox**: [Marketing Operations Manager](https://jobs.dropbox.com/listing/8366660?gh_jid=8366660) | Remote - US: Select locations | $135,000-$206,000
+- **Dropbox**: [Program Manager, Customer Programs](https://jobs.dropbox.com/listing/8177609?gh_jid=8177609) | Remote - US: Select locations | $127,000-$194,000
+- **Duolingo**: [Senior Marketing Analytics Manager](https://careers.duolingo.com/jobs/8759720002?gh_jid=8759720002) | New York, NY | $154,000-$209,000
+- **Duolingo**: [Senior Product Manager, Growth](https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002) | New York, NY; Pittsburgh, PA | $182,000-$247,000
+- **Duolingo**: [Senior Product Manager, Learning](https://careers.duolingo.com/jobs/8827944002?gh_jid=8827944002) | New York, NY; Pittsburgh, PA | $182,000-$247,000
+- **Faire**: [Strategy & Analytics Lead - Multiple Openings](https://boards.greenhouse.io/faire/jobs/8623235002?gh_jid=8623235002) | New York City, NY; San Francisco, CA | $164,000-$164,000
+- **Faire**: [Strategy & Operations Senior Lead](https://boards.greenhouse.io/faire/jobs/8923085002?gh_jid=8923085002) | New York City, NY; San Francisco, CA | $197,000-$271,000
+- **Figma**: [Product Manager, AI Growth](https://boards.greenhouse.io/figma/jobs/5989185004?gh_jid=5989185004) | San Francisco, CA • New York, NY • United States | $169,000-$303,000
+- **Figma**: [Product Manager, Billing](https://boards.greenhouse.io/figma/jobs/6266479004?gh_jid=6266479004) | San Francisco, CA • New York, NY • United States | $169,000-$303,000
+- **Figma**: [Product Manager, Collaboration Tools](https://boards.greenhouse.io/figma/jobs/6134770004?gh_jid=6134770004) | San Francisco, CA • New York, NY • United States | $169,000-$303,000
+- **Figma**: [Product Manager, Figma Pattern Library ](https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004) | San Francisco, CA • New York, NY • United States | $169,000-$303,000
+- **Figma**: [Technical Program Manager, AI](https://boards.greenhouse.io/figma/jobs/6261622004?gh_jid=6261622004) | New York, NY • United States | $185,000-$269,000
+- **Figma**: [Technical Program Manager - Infrastructure](https://boards.greenhouse.io/figma/jobs/6020719004?gh_jid=6020719004) | San Francisco, CA • New York, NY • United States | $185,000-$317,000
+- **Figma**: [Voice of the Customer Program Manager](https://boards.greenhouse.io/figma/jobs/6008343004?gh_jid=6008343004) | San Francisco, CA • New York, NY • United States | $127,000-$269,000
+- **GitLab**: [Enablement Operations Manager](https://job-boards.greenhouse.io/gitlab/jobs/8943456002) | Remote, United States | $145,000-$218,000
+- **GitLab**: [Professional Services, Program Manager](https://job-boards.greenhouse.io/gitlab/jobs/8929468002) | Remote, United States | $92,000-$156,000
+- **GitLab**: [Senior Product Manager, Switchboard](https://job-boards.greenhouse.io/gitlab/jobs/8894806002) | Remote, United States | $139,000-$235,000
+- **GitLab**: [Senior Solutions Architect Operations Manager ](https://job-boards.greenhouse.io/gitlab/jobs/8770661002) | Remote, United States | $115,000-$194,000
+- **Gusto**: [Payment Operations Manager](https://job-boards.greenhouse.io/gusto/jobs/8022501) | New York, NY - Hybrid; San Francisco, CA - Hybrid | $126,000-$191,000
+- **Gusto**: [Security Operations Analyst](https://job-boards.greenhouse.io/gusto/jobs/8348189) | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | $147,000-$178,000
+- **Gusto**: [Senior Product Manager, Tax Payments and Filing ](https://job-boards.greenhouse.io/gusto/jobs/7674093) | New York, NY - Hybrid; San Francisco, CA - Hybrid | $152,000-$230,000
+- **Harvey**: [Senior Product Operations Manager](https://jobs.ashbyhq.com/harvey/be87aefc-9e03-4294-a86f-a4c5e9fddb44) | San Francisco (Remote) | $150,000-$250,000
+- **Harvey**: [Innovation Product Manager](https://jobs.ashbyhq.com/harvey/e5272fbe-4431-4841-bf00-b9f59812b82a) | New York (Remote) | pay not listed
+- **Harvey**: [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a) | Chicago (Remote) | $108,000-$148,000
+- **Harvey**: [CX Data Analyst](https://jobs.ashbyhq.com/harvey/ecfc45be-fc15-4c16-a419-509c998b6c80) | San Francisco (Remote) | $112,000-$168,000
+- **Harvey**: [CX Data Analyst](https://jobs.ashbyhq.com/harvey/e69f2050-b4c0-4fbb-9852-2c60d2adbb45) | Remote | $112,000-$168,000
+- **Harvey**: [CX Data Analyst](https://jobs.ashbyhq.com/harvey/f8857e81-4062-4669-a7e3-7b73b114979b) | New York (Remote) | $112,000-$168,000
+- **Harvey**: [Legal Engineering Program Manager](https://jobs.ashbyhq.com/harvey/a3981433-9f7c-46f7-8245-7b1013a0f9f0) | San Francisco (Remote) | pay not listed
+- **Harvey**: [Senior Product Operations Manager, Evaluation Quality](https://jobs.ashbyhq.com/harvey/f0e4e24a-2a7a-4fc4-8872-9a8a762fecf5) | San Francisco (Remote) | pay not listed
+- **Harvey**: [Senior Product Operations Manager, Integrations](https://jobs.ashbyhq.com/harvey/514b90b4-5b4c-4e64-bc9a-2ab2ca6cf456) | New York | $150,000-$250,000
+- **Harvey**: [Senior Product Operations Manager](https://jobs.ashbyhq.com/harvey/dc967ec2-5fd8-4a92-9c81-513265cec47e) | New York (Remote) | $150,000-$250,000
+- **Harvey**: [Program Manager, Product Systems and Insights](https://jobs.ashbyhq.com/harvey/aa5babaa-bd03-45d2-beea-c159a8bec305) | New York | pay not listed
+- **Harvey**: [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/41e581a5-b5ee-47cb-94e5-6224f1559e4d) | Dallas (Remote) | $108,000-$148,000
+- **Harvey**: [Program Manager, Customer Engagement](https://jobs.ashbyhq.com/harvey/724731a2-ad58-4cb4-a784-c90386309501) | New York | $136,000-$187,000
+- **Harvey**: [Senior Product Manager, Embedded Experiences](https://jobs.ashbyhq.com/harvey/bc94becd-102e-49a1-abdc-5ce42076a68d) | San Francisco (Remote) | pay not listed
+- **Harvey**: [API Product Lead](https://jobs.ashbyhq.com/harvey/5f3959e4-8d36-4e3f-b6f4-2ee248a4f1d6) | New York (Remote) | $300,000-$300,000
+- **Harvey**: [API Product Lead](https://jobs.ashbyhq.com/harvey/310cde20-2456-4132-a3eb-b5d80e691ed5) | San Francisco (Remote) | $300,000-$300,000
+- **Harvey**: [GTM Strategy & Operations](https://jobs.ashbyhq.com/harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98) | New York (Remote) | $136,000-$204,000
+- **Harvey**: [Program Manager, Customer Education](https://jobs.ashbyhq.com/harvey/06f19e6b-f817-41ea-9c54-94d865f88428) | San Francisco (Remote) | pay not listed
+- **Harvey**: [Program Manager, Customer Education](https://jobs.ashbyhq.com/harvey/8933bce6-f85b-4a74-9530-d5c8916af055) | New York (Remote) | pay not listed
+- **Instacart**: [Product Manager, Ad Formats](https://instacart.careers/job/?gh_jid=8281405) | United States - Remote | $158,000-$199,000
+- **Instacart**: [Senior Product Manager, Instacart Business - Growth](https://instacart.careers/job/?gh_jid=8373034) | United States - Remote | $158,000-$199,000
+- **Justworks**: [Group Product Manager, Advisor Channel](https://boards.greenhouse.io/justworks/jobs/7904159?gh_jid=7904159) | New York, New York | $212,000-$274,000
+- **Justworks**: [Marketing Operations Manager — Funnel & Lifecycle](https://boards.greenhouse.io/justworks/jobs/8267509?gh_jid=8267509) | New York, New York | $121,000-$151,000
+- **Justworks**: [Program Manager, Strategic Partnerships](https://boards.greenhouse.io/justworks/jobs/8024580?gh_jid=8024580) | New York, New York | $121,000-$151,000
+- **Justworks**: [Senior Product Manager, Activation](https://boards.greenhouse.io/justworks/jobs/8356649?gh_jid=8356649) | New York, New York | $166,000-$242,000
+- **Justworks**: [Senior Product Manager, Time Global ](https://boards.greenhouse.io/justworks/jobs/8112394?gh_jid=8112394) | New York, New York | $147,000-$190,000
+- **Justworks**: [Senior Program Manager, Compliance](https://boards.greenhouse.io/justworks/jobs/8257447?gh_jid=8257447) | New York, New York | $121,000-$151,000
+- **Justworks**: [Senior Program Manager, Product](https://boards.greenhouse.io/justworks/jobs/8080327?gh_jid=8080327) | New York, New York | $166,000-$214,000
+- **Lemonade**: [Senior Product Manager - Claims Experience](https://jobs.ashbyhq.com/Lemonade/fa5d18a4-f425-4e88-8d9c-340f3bb32a8f) | TLV (Remote) | pay not listed
+- **Lemonade**: [Insurance Product Manager, Car](https://jobs.ashbyhq.com/Lemonade/8e911c39-caae-43d2-8908-d579a2739a0e) | Remote | $115,000-$140,000
+- **Lyft**: [Analytics Lead, Growth Strategy & Analytics ](https://app.careerpuck.com/job-board/lyft/job/8948773002?gh_jid=8948773002) | New York, NY | $118,000-$147,000
+- **Mercury**: [Research Operations Lead](https://job-boards.greenhouse.io/mercury/jobs/6218808004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | $170,000-$236,000
+- **Mercury**: [Senior Customer Support Service Delivery Program Manager](https://job-boards.greenhouse.io/mercury/jobs/6227550004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | $138,000-$192,000
+- **Mercury**: [Senior Data Analyst - Reconciliation](https://job-boards.greenhouse.io/mercury/jobs/6186428004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | $173,000-$235,000
+- **Mercury**: [Senior Product Manager - Business Lending](https://job-boards.greenhouse.io/mercury/jobs/6098827004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | $189,000-$250,000
+- **Mercury**: [Senior Product Manager - Consumer Credit Card](https://job-boards.greenhouse.io/mercury/jobs/6218705004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | $189,000-$250,000
+- **Mercury**: [Senior Product Manager - Fraud](https://job-boards.greenhouse.io/mercury/jobs/6236462004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | $189,000-$250,000
+- **Modern Treasury**: [Product Manager, Payments](https://jobs.ashbyhq.com/moderntreasury/f11d16f1-641b-4837-a107-f393956144e2) | San Francisco (Remote) | $170,000-$250,000
+- **MongoDB**: [Senior Product Manager, Technical Services Engineering](https://www.mongodb.com/careers/job/?gh_jid=7975695) | Austin; New York City; Palo Alto; Seattle | $126,000-$248,000
+- **NerdWallet**: [Senior Product Manager (Credit Cards)](https://jobs.ashbyhq.com/nerdwallet/385270f3-9e74-4506-b139-3c416ac8e6c3) | NerdWallet US (Remote) | $124,000-$222,000
+- **Notion**: [Product Operations Manager](https://jobs.ashbyhq.com/notion/8b82e596-e828-45db-94d5-b76acc89e749) | San Francisco, California (Remote) | $170,000-$210,000
+- **Notion**: [Technical Program Manager, EPD](https://jobs.ashbyhq.com/notion/73b0e05e-317f-4f84-8fb2-58dc8c3790a6) | San Francisco, California (Remote) | $200,000-$270,000
+- **Notion**: [Enablement Program Manager, Japan and Korea](https://jobs.ashbyhq.com/notion/414aea17-4326-4e95-84e6-09f87cb79468) | Tokyo, Japan  (Remote) | pay not listed
+- **Notion**: [Global Security Program Manager](https://jobs.ashbyhq.com/notion/e7c18c11-c8ab-47cf-afb6-6bfc61b5e74f) | San Francisco, California (Remote) | $208,000-$233,000
+- **Notion**: [AI Product Manager, Growth Marketing](https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea) | New York, New York (Remote) | $191,000-$225,000
+- **Notion**: [Revenue Enablement Program Manager, AMER](https://jobs.ashbyhq.com/notion/e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f) | San Francisco, California (Remote) | $205,000-$245,000
+- **Okta**: [Senior Data Analyst (Auth0)](https://www.okta.com/company/careers/opportunity/8304288?gh_jid=8304288) | Chicago, Illinois; New York, New York; Seattle, Washington; Washington, DC | $114,000-$156,000
+- **Okta**: [Senior Product Manager, AI Products (Auth0)](https://www.okta.com/company/careers/opportunity/8351434?gh_jid=8351434) | Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | $169,000-$259,000
+- **Okta**: [Senior Product Manager - Auth0](https://www.okta.com/company/careers/opportunity/8072515?gh_jid=8072515) | Bellevue, Washington; Chicago, Illinois; New York, New York; Toronto, Ontario, Canada; Washington, DC | $148,000-$232,000
+- **Okta**: [Senior Product Manager - Cloud Infrastructure](https://www.okta.com/company/careers/opportunity/8056315?gh_jid=8056315) | Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | $169,000-$260,000
+- **Okta**: [Senior Product Manager - Okta Identity Governance](https://www.okta.com/company/careers/opportunity/8213755?gh_jid=8213755) | Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | $169,000-$260,000
+- **OpenAI**: [Technical Program Manager, Compute Infrastructure](https://jobs.ashbyhq.com/openai/8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3) | San Francisco (Remote) | $207,000-$285,000
+- **OpenAI**: [Senior Technical Program Manager - Security](https://jobs.ashbyhq.com/openai/c414f15f-60c4-40b5-a896-d2ad6c7f4415) | US - Remote | $285,000-$285,000
+- **OpenAI**: [Supply Chain Operations Program Manager, AI Infrastructure](https://jobs.ashbyhq.com/openai/063d1957-23f0-4976-b8bd-93a0d4a31cfb) | San Francisco (Remote) | $177,000-$285,000
+- **OpenAI**: [Product Manager, Integrity](https://jobs.ashbyhq.com/openai/05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d) | San Francisco (Remote) | $347,000-$385,000
+- **OpenAI**: [Product Operations Manager](https://jobs.ashbyhq.com/openai/0dc614c9-4eec-475f-b215-5480fe41317a) | San Francisco (Remote) | $257,000-$285,000
+- **OpenAI**: [Support Operations Manager](https://jobs.ashbyhq.com/openai/c7f26e3d-7345-44a6-8e5a-3599679bfe9e) | San Francisco (Remote) | $279,000-$310,000
+- **OpenAI**: [Product Manager, Financial Engineering](https://jobs.ashbyhq.com/openai/0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc) | San Francisco (Remote) | $293,000-$325,000
+- **OpenAI**: [Supply Chain Program Manager (SCPM) - AI Infrastructure](https://jobs.ashbyhq.com/openai/c3458423-2cd6-40c0-bb5d-a5c3726a1d08) | San Francisco (Remote) | $226,000-$285,000
+- **OpenAI**: [Cyber Operations Lead, Critical Harm Operations](https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3) | San Francisco (Remote) | $252,000-$335,000
+- **OpenAI**: [Technical Program Manager, Applied API & Product ](https://jobs.ashbyhq.com/openai/cffa3a8d-918a-4e91-a1c6-3fa84a454408) | San Francisco (Remote) | $207,000-$445,000
+- **OpenAI**: [Research Program Manager, Human Data Campaigns](https://jobs.ashbyhq.com/openai/5edd5a13-2fc9-427c-ad88-2b67c97a0afe) | San Francisco (Remote) | $239,000-$328,000
+- **OpenAI**: [GRC Technical Program Manager, Product Lifecycle Assurance](https://jobs.ashbyhq.com/openai/cf1e5c80-f42e-45ab-a937-2a4024b961e1) | San Francisco (Remote) | $216,000-$240,000
+- **OpenAI**: [Platform Operations Program Manager](https://jobs.ashbyhq.com/openai/616ef2ce-3790-432d-9a6d-32abb2f52ff9) | San Francisco (Remote) | $252,000-$280,000
+- **OpenAI**: [Forward Deployment Strategy and Operations](https://jobs.ashbyhq.com/openai/08e8d03a-df94-46af-8664-cd9aab1af445) | San Francisco (Remote) | $293,000-$325,000
+- **OpenAI**: [GRC Program Manager, Audit & Controls](https://jobs.ashbyhq.com/openai/aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3) | San Francisco (Remote) | $216,000-$252,000
+- **OpenAI**: [Asset Compliance Program Lead, Hardware](https://jobs.ashbyhq.com/openai/bb759305-03a3-442c-a694-ae9ef478b1fd) | San Francisco (Remote) | $216,000-$240,000
+- **OpenAI**: [Product Manager, Frontier Risks Safety](https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b) | San Francisco (Remote) | $347,000-$445,000
+- **OpenAI**: [Technical Systems Program Manager, User Operations](https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429) | San Francisco (Remote) | $216,000-$240,000
+- **OpenAI**: [Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3) | San Francisco (Remote) | $252,000-$280,000
+- **OpenAI**: [Technical Program Manager, Actuators](https://jobs.ashbyhq.com/openai/0728d036-6057-4194-942f-34254610c18f) | San Francisco (Remote) | $207,000-$285,000
+- **OpenAI**: [Product Manager, Youth](https://jobs.ashbyhq.com/openai/cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b) | San Francisco (Remote) | $293,000-$385,000
+- **OpenAI**: [Safety Response Operations Lead](https://jobs.ashbyhq.com/openai/91653d95-27fc-44bd-bbb3-7078fd6a5718) | San Francisco (Remote) | $252,000-$280,000
+- **OpenAI**: [Strategy & Operations Lead, France](https://jobs.ashbyhq.com/openai/5899e8d5-132f-40b3-9ff6-37830644743f) | Paris, France (Remote) | pay not listed
+- **OpenAI**: [Technical Program Manager, Infrastructure Systems & Tooling](https://jobs.ashbyhq.com/openai/4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d) | San Francisco (Remote) | $226,000-$285,000
+- **OpenAI**: [Research Program Manager, Governance](https://jobs.ashbyhq.com/openai/35e6355f-52fd-405e-b5b6-98b275666d39) | San Francisco (Remote) | $239,000-$328,000
+- **OpenAI**: [Strategy & Operations Lead - Japan](https://jobs.ashbyhq.com/openai/f76d120b-7d1b-4e80-aaf8-5d2c6b38a7ca) | Tokyo, Japan (Remote) | pay not listed
+- **OpenAI**: [Product Manager, Enterprise Identity ](https://jobs.ashbyhq.com/openai/83f6d415-9462-4afc-a539-ca8d996e011a) | San Francisco (Remote) | $347,000-$490,000
+- **OpenAI**: [Research Program Manager, Frontier Assurance](https://jobs.ashbyhq.com/openai/356c5dca-472d-458e-826e-51d923e93eaa) | San Francisco (Remote) | $239,000-$328,000
+- **OpenAI**: [Service Design Program Manager, Support](https://jobs.ashbyhq.com/openai/98cdff28-940d-48e8-b1d7-a0df38dd16d8) | San Francisco (Remote) | $216,000-$310,000
+- **OpenAI**: [Security Program Manager](https://jobs.ashbyhq.com/openai/6fd50ace-941b-4559-992f-e53f9b76c9a0) | US - Remote | $310,000-$310,000
+- **OpenAI**: [Technical Program Manager, Global Programs — Applied AI Engineering](https://jobs.ashbyhq.com/openai/cd3c9c99-9527-4ba2-bea7-9f8f4892bc62) | San Francisco (Remote) | $251,000-$280,000
+- **OpenAI**: [Vendor Security Technical Program Manager](https://jobs.ashbyhq.com/openai/3ae71c21-60dd-42b2-a913-58df05988976) | US - Remote | $257,000-$285,000
+- **OpenAI**: [Data Program Manager, Science](https://jobs.ashbyhq.com/openai/2bdd1b8b-2883-40fb-b006-583959ad4c5f) | San Francisco (Remote) | $162,000-$285,000
+- **OpenAI**: [Compensation Operations Analyst](https://jobs.ashbyhq.com/openai/31df540f-4062-46e8-918f-b747a90c7052) | San Francisco (Remote) | $180,000-$200,000
+- **OpenAI**: [Compensation Programs & Operations Lead](https://jobs.ashbyhq.com/openai/d1e4178d-8eb6-4727-9601-e230cb96eeee) | San Francisco (Remote) | $270,000-$320,000
+- **OpenAI**: [Compliance Program Manager — Regulatory Compliance](https://jobs.ashbyhq.com/openai/5f094405-1b54-419b-88b2-df1d7eb16af0) | San Francisco (Remote) | $216,000-$240,000
+- **OpenAI**: [Procurement Operations Manager](https://jobs.ashbyhq.com/openai/c9832989-edc1-4f2f-8a79-8fa29f5623e2) | San Francisco (Remote) | $162,000-$180,000
+- **OpenAI**: [Technical Program Manager, Lab Infrastructure (Silicon & Systems)](https://jobs.ashbyhq.com/openai/533659ff-2272-4683-87c9-b07d00feea4c) | San Francisco (Remote) | $257,000-$352,000
+- **OpenAI**: [Strategy and Operations Lead, Creative Partnerships](https://jobs.ashbyhq.com/openai/7b70517d-8c96-4c4a-8e4a-37859cf68747) | San Francisco (Remote) | $302,000-$335,000
+- **OpenAI**: [Program Manager, Local Community Impact](https://jobs.ashbyhq.com/openai/6ebd3534-d65b-4d90-ba96-6a54de31409d) | New York City (Remote) | $165,000-$184,000
+- **OpenAI**: [Research Program Manager, Safety Measurement ](https://jobs.ashbyhq.com/openai/4bcc25ef-cf03-47db-896c-0fd9122afab1) | San Francisco (Remote) | $239,000-$328,000
+- **OpenAI**: [Research Program Manager, Safety Systems](https://jobs.ashbyhq.com/openai/d769a04e-c300-454a-8c68-1c93d04a6bb6) | San Francisco (Remote) | $239,000-$328,000
+- **OpenAI**: [Technical Program Manager, Capacity Analytics & Tooling](https://jobs.ashbyhq.com/openai/5cc72bc7-e6a0-40e0-9f60-23474cd9acdb) | San Francisco (Remote) | $207,000-$285,000
+- **OpenAI**: [Technical Program Manager, Research Compute Services](https://jobs.ashbyhq.com/openai/e49133e6-4030-4295-b393-1725aa410344) | San Francisco (Remote) | $207,000-$285,000
+- **OpenAI**: [Technical Program Manager, Global Infrastructure Planning](https://jobs.ashbyhq.com/openai/df242b29-6a84-4968-8d57-cbeec20dee67) | San Francisco (Remote) | $207,000-$285,000
+- **OpenAI**: [Program Manager, Infrastructure Systems Transformation](https://jobs.ashbyhq.com/openai/681d205f-5b03-4d4d-a024-5ae7815bfde5) | San Francisco (Remote) | $278,000-$308,000
+- **OpenAI**: [Technical Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5) | San Francisco (Remote) | $189,000-$252,000
+- **OpenAI**: [Model Safety Program Manager, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/4444d839-3f58-4369-a241-985acbbbf2f9) | San Francisco (Remote) | $252,000-$280,000
+- **OpenAI**: [Product Manager, ChatGPT Business Growth](https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f) | San Francisco (Remote) | $347,000-$445,000
+- **OpenAI**: [Onboarding Program Manager - APAC](https://jobs.ashbyhq.com/openai/70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b) | Singapore (Remote) | pay not listed
+- **OpenAI**: [Technical Product Manager, GRC Systems](https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b) | San Francisco (Remote) | $401,000-$445,000
+- **OpenAI**: [Global Transportation Program Manager](https://jobs.ashbyhq.com/openai/a5d30d9b-0127-4682-be03-d787467e606f) | San Francisco (Remote) | $158,000-$175,000
+- **OpenAI**: [Product Manager, Native Learning and Credentials](https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1) | San Francisco (Remote) | $347,000-$445,000
+- **OpenAI**: [Global Events Strategy & Operations Lead](https://jobs.ashbyhq.com/openai/811d3085-41fb-4e6d-8003-617fbde96818) | San Francisco (Remote) | $272,000-$302,000
+- **OpenAI**: [Certification Operations and Policy Program Manager](https://jobs.ashbyhq.com/openai/4311ea62-f628-4689-bec5-de886bb1f191) | San Francisco (Remote) | $207,000-$230,000
+- **OpenAI**: [GTM Strategy & Operations, Enterprise](https://jobs.ashbyhq.com/openai/490c443e-d555-4fd0-a5c8-d754f6ba6d23) | New York City (Remote) | $239,000-$265,000
+- **OpenAI**: [Program Manager, Critical Harm Operations](https://jobs.ashbyhq.com/openai/eecf56df-1a74-4497-a8cd-ea3890d4155a) | San Francisco (Remote) | $252,000-$280,000
+- **OpenAI**: [Cloud GTM Program Lead](https://jobs.ashbyhq.com/openai/76709e27-2fe8-4930-ac87-76a8ef484a67) | San Francisco (Remote) | $239,000-$279,000
+- **Oscar Health**: [Group Product Manager, Lucie Platform](https://oscarhealth.com/careers/jobs?gh_jid=8315120) | New York, New York, United States | $180,000-$236,000
+- **Oscar Health**: [Product Manager, Lucie Platform](https://oscarhealth.com/careers/jobs?gh_jid=8312402) | New York, New York, United States | $135,000-$178,000
+- **Oscar Health**: [Technical Program Manager](https://oscarhealth.com/careers/jobs?gh_jid=8264978) | New York, New York, United States | $117,000-$154,000
+- **Oscar Health**: [Technical Program Manager, Data](https://oscarhealth.com/careers/jobs?gh_jid=8319419) | New York, New York, United States | $117,000-$154,000
+- **Paxos**: [Senior Product Manager, Compliance & Platform Experience](https://jobs.ashbyhq.com/paxos/bb9e53d1-341f-41a8-ab47-04d1c89425bf) | Remote - United States (East Coast) | $203,000-$233,000
+- **Paxos**: [Senior Product Manager, Liquidity & Money Movement](https://jobs.ashbyhq.com/paxos/24fab342-8162-4d64-890e-e771147c67ca) | Remote - NYC, New York | $216,000-$247,000
+- **Paxos**: [ Senior Product Manager, Custody](https://jobs.ashbyhq.com/paxos/501fcbfb-471f-4d03-ad95-0d66349ed750) | Remote - United States (East Coast) | $216,000-$247,000
+- **Peloton**: [Group Product Manager](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8384770) | New York, New York | $215,000-$265,000
+- **Peloton**: [Product Manager](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399956) | New York, New York | $140,000-$166,000
+- **Peloton**: [Sr. Engineering Program Manager](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8401009) | New York, New York | $173,000-$213,000
+- **Perplexity**: [Program Manager, Talent Acquisition](https://jobs.ashbyhq.com/Perplexity/8ede25ea-9212-4007-bb99-feae4d1a3014) | San Francisco (Remote) | $180,000-$200,000
+- **Perplexity**: [Product Manager, SMB Growth](https://jobs.ashbyhq.com/Perplexity/182ab2ec-6fb1-409b-a2dc-63c7832b0a13) | New York City | $250,000-$340,000
+- **Perplexity**: [Product Manager, Platform](https://jobs.ashbyhq.com/Perplexity/a8c79425-eb48-40e0-8557-93460fa67097) | New York City | $250,000-$340,000
+- **Perplexity**: [Billing Operations Lead](https://jobs.ashbyhq.com/Perplexity/702c7eb8-9908-407f-bcb5-647a227819d6) | San Francisco (Remote) | $140,000-$185,000
+- **Pinterest**: [Senior Product Manager, Deceptive Content](https://www.pinterestcareers.com/jobs/?gh_jid=7718015) | San Francisco, CA, US; Seattle, WA, US; Remote, CA, US | $139,000-$287,000
+- **Pinterest**: [Senior Product Manager, Privacy-Centric Measurement](https://www.pinterestcareers.com/jobs/?gh_jid=8234538) | Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | $164,000-$288,000
+- **Pinterest**: [Senior Technical Program Manager, Infrastructure](https://www.pinterestcareers.com/jobs/?gh_jid=8368950) | San Francisco, CA, US; Remote, US | $123,000-$254,000
+- **Pinterest**: [Sr. Product Manager, Ads Quality Delivery](https://www.pinterestcareers.com/jobs/?gh_jid=7770970) | Palo Alto, CA, US; Seattle, WA, US; Remote, CA, US | $139,000-$287,000
+- **Pinterest**: [Sr. Product Manager, Data and Signals Intelligence](https://www.pinterestcareers.com/jobs/?gh_jid=8238389) | New York, NY, US | $164,000-$287,000
+- **Pinterest**: [Sr. Project & Program Manager, Quality - Trust & Safety ](https://www.pinterestcareers.com/jobs/?gh_jid=8115849) | San Francisco, CA, US; Remote, US | $98,000-$202,000
+- **Pinterest**: [Sr. Technical Program Manager, Ads Delivery Infrastructure](https://www.pinterestcareers.com/jobs/?gh_jid=8208419) | San Francisco, CA, US; Remote, US | $123,000-$254,000
+- **Pinterest**: [Technical Program Manager II](https://www.pinterestcareers.com/jobs/?gh_jid=8369211) | San Francisco, CA, US; Remote, US | $103,000-$214,000
+- **Plaid**: [Product Manager - Connectivity Platform](https://jobs.ashbyhq.com/plaid/94ecbba3-660c-4604-a4f5-071f5c2c74d8) | New York City Office (Remote) | pay not listed
+- **Plaid**: [Product Manager, Financial Management](https://jobs.ashbyhq.com/plaid/8b5aa324-bbb5-472b-8536-76b705c80829) | New York City Office (Remote) | pay not listed
+- **Plaid**: [Product Manager, Growth](https://jobs.ashbyhq.com/plaid/542d46b1-1032-49c8-b96f-806ace7b3a8b) | New York City Office (Remote) | pay not listed
+- **Plaid**: [Product Operations Specialist](https://jobs.ashbyhq.com/plaid/a063f469-1ec5-44d1-8cc5-1da47a7b8783) | San Francisco HQ (Remote) | $130,000-$163,000
+- **Plaid**: [Product Manager, Privacy & Data Governance](https://jobs.ashbyhq.com/plaid/60597a34-79d5-45ac-a0c8-b3340fa88b95) | San Francisco HQ (Remote) | pay not listed
+- **Plaid**: [Product Manager - Data Supply Health and Traffic](https://jobs.ashbyhq.com/plaid/058c0896-18fb-47a5-8b34-2f1a78623312) | New York City Office (Remote) | pay not listed
+- **Plaid**: [Executive Operations Leader](https://jobs.ashbyhq.com/plaid/c7395637-aa6b-43c0-8204-f0381f9b04be) | San Francisco HQ (Remote) | pay not listed
+- **Plaid**: [People Operations Manager](https://jobs.ashbyhq.com/plaid/c38d85e9-4608-4615-a65b-baac1b80f871) | San Francisco HQ (Remote) | pay not listed
+- **Plaid**: [Product Manager - Agent Trust](https://jobs.ashbyhq.com/plaid/39168403-8a4d-47eb-b601-67f7f84a7439) | New York City Office (Remote) | pay not listed
+- **Plaid**: [Product Manager - Account Verification](https://jobs.ashbyhq.com/plaid/bd39ffbf-8722-440f-a4aa-4aefc8049b97) | New York City Office (Remote) | pay not listed
+- **Reddit**: [Group Product Manager, Finance Technology](https://job-boards.greenhouse.io/reddit/jobs/8075185) | Remote - United States | $210,000-$295,000
+- **Reddit**: [Product Manager, AI Foundations](https://job-boards.greenhouse.io/reddit/jobs/8367400) | Remote - United States | $260,000-$365,000
+- **Reddit**: [Product Manager, Developer Ecosystem](https://job-boards.greenhouse.io/reddit/jobs/8331370) | Remote - United States | $232,000-$325,000
+- **Reddit**: [Product Manager, Ecosystem Relevance](https://job-boards.greenhouse.io/reddit/jobs/8148055) | Remote - United States | $232,000-$325,000
+- **Reddit**: [Revenue Strategy & Operations Partner](https://job-boards.greenhouse.io/reddit/jobs/8289304) | New York City, NY | $180,000-$252,000
+- **Reddit**: [Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)](https://job-boards.greenhouse.io/reddit/jobs/8359289) | Remote - United States | $167,000-$234,000
+- **Reddit**: [Senior Product Manager, Go-To-Market Systems ](https://job-boards.greenhouse.io/reddit/jobs/8212175) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | $154,000-$216,000
+- **Reddit**: [Senior Product Manager, Notifications](https://job-boards.greenhouse.io/reddit/jobs/8237639) | Remote - United States | $190,000-$267,000
+- **Reddit**: [Senior Program Manager, Business Process Transformation](https://job-boards.greenhouse.io/reddit/jobs/8010425) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | $154,000-$216,000
+- **Robinhood**: [Marketing Program Manager](https://boards.greenhouse.io/robinhood/jobs/8400293?t=gh_src=&gh_jid=8400293) | New York, NY | $93,000-$140,000
+- **Robinhood**: [Senior Physical Security Operations Manager](https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Advisor Marketplace](https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Brokerage Platform](https://boards.greenhouse.io/robinhood/jobs/8346658?t=gh_src=&gh_jid=8346658) | Chicago, IL; Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Capital Markets](https://boards.greenhouse.io/robinhood/jobs/8204521?t=gh_src=&gh_jid=8204521) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Crypto Wallet](https://boards.greenhouse.io/robinhood/jobs/8082718?t=gh_src=&gh_jid=8082718) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Gold Growth](https://boards.greenhouse.io/robinhood/jobs/8247333?t=gh_src=&gh_jid=8247333) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Money Movement Experiences ](https://boards.greenhouse.io/robinhood/jobs/8257636?t=gh_src=&gh_jid=8257636) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Paid Marketing](https://boards.greenhouse.io/robinhood/jobs/8334663?t=gh_src=&gh_jid=8334663) | Bellevue, WA; Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Senior Product Manager, Trading Tools](https://boards.greenhouse.io/robinhood/jobs/8257655?t=gh_src=&gh_jid=8257655) | Menlo Park, CA; New York, NY | $129,000-$195,000
+- **Robinhood**: [Technical Program Manager](https://boards.greenhouse.io/robinhood/jobs/8301728?t=gh_src=&gh_jid=8301728) | Menlo Park, CA; New York, NY | $110,000-$165,000
+- **Samsara**: [Lead Product Manager](https://www.samsara.com/company/careers/roles/8315122?gh_jid=8315122) | Remote - CA; Remote - Chicago; Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | $130,000-$219,000
+- **Samsara**: [Sr Finance Program Manager](https://www.samsara.com/company/careers/roles/8223708?gh_jid=8223708) | Remote - CA; Remote - Chicago; Remote - Houston | $102,000-$154,000
+- **Samsara**: [Sr. Program Manager, GTM Programs](https://www.samsara.com/company/careers/roles/8383258?gh_jid=8383258) | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX | $102,000-$154,000
+- **Samsara**: [Sr. Project/Program Manager II](https://www.samsara.com/company/careers/roles/8393592?gh_jid=8393592) | Remote - FL; Remote - GA; Remote - PA | $115,000-$155,000
+- **Samsara**: [Supply Chain Program Manager](https://www.samsara.com/company/careers/roles/8393540?gh_jid=8393540) | Remote - US; USA | $111,000-$168,000
+- **Samsara**: [Supply Chain Program Manager](https://www.samsara.com/company/careers/roles/8327792?gh_jid=8327792) | Remote - US | $97,000-$147,000
+- **SeatGeek**: [Lead Product Manager, Fan Experience](https://seatgeek.com/jobs/8282228?gh_jid=8282228) | New York, New York | $152,000-$220,000
+- **SeatGeek**: [Lead Product Manager, Fan Experience](https://seatgeek.com/jobs/8282225?gh_jid=8282225) | Remote - United States | $152,000-$220,000
+- **SeatGeek**: [Senior Data Analyst, Supply](https://seatgeek.com/jobs/8287458?gh_jid=8287458) | Remote - United States | $108,000-$157,000
+- **SeatGeek**: [Senior Data Analyst, Supply](https://seatgeek.com/jobs/8287488?gh_jid=8287488) | New York, New York | $108,000-$157,000
+- **SoFi**: [Senior Product Manager](https://sofi.com/careers/job/8008387003?gh_jid=8008387003) | CA - San Francisco; NY - New York City; WA- Seattle | pay not listed
+- **Spotify**: [Demand Generation & Campaign Operations Manager](https://jobs.lever.co/spotify/419c2f72-1e1f-4832-a375-7d19fba8cd6a) | New York, NY (Remote) | pay not listed
+- **Spotify**: [Senior Program Manager – Financial Engineering (FinE)](https://jobs.lever.co/spotify/82c278ac-c73b-460a-b955-f11097447bff) | New York, NY | pay not listed
+- **Squarespace**: [Senior Product Manager, Acuity Scheduling, Payments](http://www.squarespace.com/about/careers?gh_jid=8205239) | New York City | $153,000-$247,000
+- **Stripe**: [AI Solutions Program Manager, Finance](https://stripe.com/jobs/search?gh_jid=8221776) | SEA, SF, NYC, CHI | pay not listed
+- **Stripe**: [Campaign Strategy & Operations Manager](https://stripe.com/jobs/search?gh_jid=7584016) | San Francisco, Seattle, New York, Chicago, Remote in the US | pay not listed
+- **Stripe**: [Enterprise Risk Management (ERM) Program Lead, MALPB](https://stripe.com/jobs/search?gh_jid=7742552) | US-Remote | pay not listed
+- **Stripe**: [Finance & Strategy Analyst](https://stripe.com/jobs/search?gh_jid=8397987) | SEA, SF, NYC, CHI | pay not listed
+- **Stripe**: [Fraud Operations Manager](https://stripe.com/jobs/search?gh_jid=8175832) | US-Remote | pay not listed
+- **Stripe**: [Marketing Operations Program Manager](https://stripe.com/jobs/search?gh_jid=8283786) | US Remote | pay not listed
+- **Stripe**: [Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing](https://stripe.com/jobs/search?gh_jid=8384782) | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | pay not listed
+- **Stripe**: [Marketing Technology Program Manager](https://stripe.com/jobs/search?gh_jid=8257939) | US Remote | pay not listed
+- **Stripe**: [Operations Program Manager, Consumer Support](https://stripe.com/jobs/search?gh_jid=8288334) | NYC | pay not listed
+- **Stripe**: [Product Lead, Support Experience](https://stripe.com/jobs/search?gh_jid=8332341) | US - East Coast, New York, US - Remote | pay not listed
+- **Stripe**: [Product Manager, Consumer Bank Network](https://stripe.com/jobs/search?gh_jid=8384438) | SF, SEA, NYC, Chicago, Toronto | pay not listed
+- **Stripe**: [Product Manager - Developer Experience, Bridge](https://stripe.com/jobs/search?gh_jid=8204227) | San Francisco Or New York | pay not listed
+- **Stripe**: [Product Manager, Disputes](https://stripe.com/jobs/search?gh_jid=7983854) | New York, Chicago, Seattle, San Francisco | pay not listed
+- **Stripe**: [Product Manager, Finance Operations](https://stripe.com/jobs/search?gh_jid=8393939) | US-Remote | pay not listed
+- **Stripe**: [Product Manager, Financial Connections](https://stripe.com/jobs/search?gh_jid=8384434) | SSF, Seattle, NYC, Chicago, Toronto | pay not listed
+- **Stripe**: [Product Manager, Global Payouts](https://stripe.com/jobs/search?gh_jid=7994443) | New York | pay not listed
+- **Stripe**: [Product Manager, Infrastructure](https://stripe.com/jobs/search?gh_jid=8165265) | US-Seattle, US-Remote | pay not listed
+- **Stripe**: [Product Manager, Link - Consumer](https://stripe.com/jobs/search?gh_jid=7392697) | SF, SEA, NY, Remote-US | pay not listed
+- **Stripe**: [Product Manager: New Grad Accelerator](https://stripe.com/jobs/search?gh_jid=7737124) | San Francisco, New York City, Seattle | pay not listed
+- **Stripe**: [Product Manager - Payments Experience, Bridge](https://stripe.com/jobs/search?gh_jid=8223723) | San Francisco Or New York | pay not listed
+- **Stripe**: [Product Manager, Radar](https://stripe.com/jobs/search?gh_jid=8301646) | San Francisco, Seattle, New York, US - Remote | pay not listed
+- **Stripe**: [Product Manager, Radar - Fraud and Abuse Prevention](https://stripe.com/jobs/search?gh_jid=8306158) | San Francisco, Seattle, New York, US-Remote | pay not listed
+- **Stripe**: [Product Manager, Startup Products](https://stripe.com/jobs/search?gh_jid=7901987) | NYC, Chicago, Seattle, San Francisco | pay not listed
+- **Stripe**: [Product Operations Manager](https://stripe.com/jobs/search?gh_jid=8315943) | US Remote | pay not listed
+- **Stripe**: [Product Strategy & Operations, Crypto S&O](https://stripe.com/jobs/search?gh_jid=8421263) | New York, NY | $161,000-$238,000
+- **Stripe**: [Program Manager, Card Network Office (Card Networks)](https://stripe.com/jobs/search?gh_jid=8081754) | US-SF, US-NYC, US-Seattle, US-Remote | pay not listed
+- **Stripe**: [Program Manager, Commercial Solutions](https://stripe.com/jobs/search?gh_jid=8224617) | Remote/Hybrid | pay not listed
+- **Stripe**: [Program Manager, Commercial Solutions (Product Integration)](https://stripe.com/jobs/search?gh_jid=8279867) | US-Remote | pay not listed
+- **Stripe**: [Program Manager, Competitive Programs](https://stripe.com/jobs/search?gh_jid=8175673) | SF, NYC, Seattle, Remote | pay not listed
+- **Stripe**: [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | pay not listed
+- **Stripe**: [Program Manager, Risk Ops Enablement](https://stripe.com/jobs/search?gh_jid=7214197) | US-Remote | pay not listed
+- **Stripe**: [Regulatory Reporting Program Manager, Stablecoin](https://stripe.com/jobs/search?gh_jid=7650177) | SEA, SF, NYC, CHI | pay not listed
+- **Stripe**: [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=7230921) | Chicago, Atlanta, US-Remote, Toro | pay not listed
+- **Stripe**: [Risk Operations Analyst - Restricted Business Operations ](https://stripe.com/jobs/search?gh_jid=8175824) | Chicago, Atlanta, US-Remote, Toro | pay not listed
+- **Stripe**: [Startup Products Strategy & Operations, Insights & Analytics](https://stripe.com/jobs/search?gh_jid=8234710) | Remote US | pay not listed
+- **Stripe**: [Startup Products Strategy & Operations, Product Strategy](https://stripe.com/jobs/search?gh_jid=8248415) | US-Remote | pay not listed
+- **Stripe**: [Strategic Business Performance, Central Strategy & Operations](https://stripe.com/jobs/search?gh_jid=8155580) | US-Chicago, US-Remote, US-Seattle, US-San Francisco | pay not listed
+- **Stripe**: [Strategy & Operations Business Partner, Solution Architecture ](https://stripe.com/jobs/search?gh_jid=8214620) | NYC, SF, Chicago, Seattle, US | pay not listed
+- **Stripe**: [Strategy & Operations, Infrastructure](https://stripe.com/jobs/search?gh_jid=8171095) | Remote US | pay not listed
+- **Stripe**: [Technical Program Manager, Extensibility ](https://stripe.com/jobs/search?gh_jid=8114397) | Remote US  | pay not listed
+- **Stripe**: [Technical Program Manager, Extensibility Platform](https://stripe.com/jobs/search?gh_jid=8282859) | US Remote  | pay not listed
+- **Stripe**: [Technical Program Manager, Money-as-a-Service](https://stripe.com/jobs/search?gh_jid=8042055) | Remote in the US | pay not listed
+- **Toast**: [Senior Product Manager, Lending](https://careers.toasttab.com/jobs?gh_jid=8245664) | Remote, US | $125,000-$254,000
+- **Twilio**: [Staff, Product Manager - Identity](https://job-boards.greenhouse.io/twilio/jobs/8319160) | Remote - US | $159,000-$234,000
+- **Vercel**: [Product Manager, Observability](https://job-boards.greenhouse.io/vercel/jobs/6147956004) | Hybrid - New York City | $172,000-$258,000
+- **Zocdoc**: [Senior Product Manager](https://job-boards.greenhouse.io/zocdoc/jobs/8360585) | New York, NY | $170,000-$230,000
+- **Affirm**: [IT Product Manager](https://job-boards.greenhouse.io/affirm/jobs/8075412003) | Remote US | $115,000-$130,000 (below pay floor)
+- **Attentive**: [Legal Operations Analyst](https://job-boards.greenhouse.io/attentive/jobs/4471774009) | New York, NY (Hybrid) | $71,000-$95,000 (below pay floor)
+- **Braze**: [Senior CX Operations Lead](https://job-boards.greenhouse.io/braze/jobs/8332488) | New York City | $84,000-$139,000 (below pay floor)
+- **Datadog**: [Legal Operations Manager](https://careers.datadoghq.com/detail/8189660/?gh_jid=8189660) | New York, New York, USA | $96,000-$128,000 (below pay floor)
+- **DoorDash**: [Associate,  DashMart - Supply Chain Profitability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8273901) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Washington DC; Chicago, IL; Tempe, AZ | $74,000-$110,000 (below pay floor)
+- **DoorDash**: [Associate, Strategy & Operations, Merchant Onboarding & Experience](https://job-boards.greenhouse.io/doordashusa/jobs/8289516) | New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Washington, D.C.; Austin, TX; Denver, CO - Remote | $74,000-$110,000 (below pay floor)
+- **DoorDash**: [Senior Associate, Marketplace - Occasions Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/8348372) | New York, NY | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, Marketplace - Restaurant Growth Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8367968) | New York, NY; San Francisco, CA | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, Merchant Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8259297) | New York, NY; San Francisco, CA; Tempe, AZ; Chicago, IL; Austin, TX; Denver, CO; Los Angeles, CA; Miami, FL; Seattle, WA | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, New Verticals - Fulfillment Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8189143) | San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO;  Washington, DC; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, New Verticals - Grocery Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/7859504) | New York, NY; San Francisco, CA; Washington D.C. | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, New Verticals - Retail Shopping Experience Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/8161490) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Washington, D.C.; Chicago, IL; Tempe, AZ | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, Strategy & Operations, DoorDash for Business (Merchant)](https://job-boards.greenhouse.io/doordashusa/jobs/8209236) | New York, NY; San Francisco, CA | $87,000-$128,000 (below pay floor)
+- **DoorDash**: [Senior Associate, Strategy & Operations, DoorDash for Business (Self Serve Meal Manager)](https://job-boards.greenhouse.io/doordashusa/jobs/8350324) | Seattle, WA; New York, NY; San Francisco, CA; Los Angeles, CA  | $87,000-$128,000 (below pay floor)
+- **Flexport**: [Associate Program Manager](https://job-boards.greenhouse.io/flexport/jobs/8214366) | New York City, New York, United States | $77,000-$96,000 (below pay floor)
+- **Instacart**: [Program Manager, Escalation Management](https://instacart.careers/job/?gh_jid=8337981) | United States - Remote | $71,000-$75,000 (below pay floor)
+- **Justworks**: [Strategy Operations Manager ](https://boards.greenhouse.io/justworks/jobs/8325992?gh_jid=8325992) | New York, New York | $109,000-$136,000 (below pay floor)
+- **Lemonade**: [Associate Insurance Product Manager, Car ](https://jobs.ashbyhq.com/Lemonade/70be3cf8-107a-4352-bdbe-648de1040e33) | Remote | $85,000-$107,000 (below pay floor)
+- **Lyft**: [Program Manager, AV Safety Policy & Programs](https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002) | New York, NY | $108,000-$135,000 (below pay floor)
+- **Oscar Health**: [Operations Analyst, Plan Loading](https://oscarhealth.com/careers/jobs?gh_jid=8286491) | Remote | $55,000-$81,000 (below pay floor)
+- **Oscar Health**: [Program Lead, Payor Connections/Interoperability](https://oscarhealth.com/careers/jobs?gh_jid=7967703) | Remote | $91,000-$133,000 (below pay floor)
+- **Oscar Health**: [Provider Data Operations Lead](https://oscarhealth.com/careers/jobs?gh_jid=8334717) | Remote | $55,000-$73,000 (below pay floor)
