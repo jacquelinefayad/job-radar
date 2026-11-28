@@ -1,0 +1,18 @@
+{
+  "title_include": [
+    "business operations", "bizops", "biz ops", "strategy & operations", "strategy and operations",
+    "program manager", "technical program", "program lead", "operations manager", "operations lead",
+    "product manager", "product operations", "product analyst", "product lead",
+    "analytics manager", "analytics lead", "data analyst", "business analyst", "strategy analyst",
+    "operations analyst", "chief of staff", "launch manager", "partner operations", "payments operations"
+  ],
+  "title_exclude": [
+    "intern", "internship", "director", "vice president", "vp ", "vp,", "head of", "chief technology",
+    "principal", "staff ", "software engineer", "engineering manager", "machine learning engineer",
+    "sales", "account executive", "recruit", "counsel", "attorney", "nurse", "physician",
+    "defense", "federal", "public sector", "clearance"
+  ],
+  "location_include": ["new york", "nyc", "brooklyn", "remote"],
+  "location_exclude_if_remote": ["canada", "uk", "united kingdom", "europe", "emea", "india", "apac", "latam", "brazil", "mexico", "germany", "ireland", "london", "toronto"],
+  "pay_floor_flag": 140000
+}
