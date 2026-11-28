@@ -14,5 +14,6 @@
   ],
   "location_include": ["new york", "nyc", "brooklyn", "remote"],
   "location_exclude_if_remote": ["canada", "uk", "united kingdom", "europe", "emea", "india", "apac", "latam", "brazil", "mexico", "germany", "ireland", "london", "toronto"],
-  "pay_floor_flag": 140000
+  "pay_floor_flag": 140000,
+  "max_years": 8
 }
