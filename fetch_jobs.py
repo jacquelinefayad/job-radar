@@ -108,6 +108,28 @@ def normalize(ats, company, raw):
     return jobs
 
 
+YEARS_RE = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|\u2013|to)\s*\d{1,2}\s*\+?\s*)?years?\b(?=.{0,80}experience)", re.I | re.S)
+
+
+def years_asked(text):
+    """Largest minimum-years requirement mentioned near the word 'experience', or None."""
+    vals = [int(m.group(1)) for m in YEARS_RE.finditer(text or "")]
+    vals = [v for v in vals if 1 <= v <= 15]
+    return max(vals) if vals else None
+
+
+def tier(years):
+    if years is None:
+        return "Years not stated"
+    if years <= 4:
+        return "Meets years"
+    if years <= 5:
+        return "Apply if strong match"
+    if years <= 7:
+        return "Referral or strong match"
+    return "Skip for now"
+
+
 def matches(job):
     title = " " + job["title"].lower() + " "
     loc = job["location"].lower()
@@ -151,6 +173,10 @@ def main():
                 seen.add(job["id"])
                 if matches(job):
                     job["ats"] = ats
+                    job["years"] = years_asked(job["description"])
+                    job["tier"] = tier(job["years"])
+                    if job["years"] is not None and job["years"] >= CONFIG.get("max_years", 8):
+                        continue
                     new_jobs.append(job)
             break
         if not found:
@@ -173,10 +199,12 @@ def main():
         lines += ["First run: this is the full current backlog, not just new postings.", ""]
     lines += [f"{len(new_jobs)} new jobs across {len(companies) - len(unresolved)} companies "
               f"({len(unresolved)} feeds not found).", ""]
-    for j in sorted(new_jobs, key=lambda x: (x["below_pay_floor"], x["company"])):
+    order = {"Meets years": 0, "Apply if strong match": 1, "Years not stated": 2, "Referral or strong match": 3}
+    for j in sorted(new_jobs, key=lambda x: (x["below_pay_floor"], order.get(x["tier"], 9), x["company"])):
         pay = f"${j['pay_low']:,}-${j['pay_high']:,}" if j["pay_low"] and j["pay_high"] else "pay not listed"
         flag = " (below pay floor)" if j["below_pay_floor"] else ""
-        lines.append(f"- **{j['company']}**: [{j['title']}]({j['url']}) | {j['location']} | {pay}{flag}")
+        yrs = f"{j['years']}+ yrs" if j["years"] else "yrs n/a"
+        lines.append(f"- **{j['company']}**: [{j['title']}]({j['url']}) | {j['location']} | {pay} | {yrs}, {j['tier']}{flag}")
     (DATA / "latest.md").write_text("\n".join(lines) + "\n")
     print(f"{len(new_jobs)} new matching jobs; {len(unresolved)} unresolved", file=sys.stderr)
 
