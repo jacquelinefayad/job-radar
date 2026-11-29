@@ -7,3 +7,5 @@ Bilt Rewards,biltrewards
 Dataminr,dataminr
 Rippling,rippling
 Hinge Health,hingehealth
+ThredUp,thredup
+Olaplex,olaplex
