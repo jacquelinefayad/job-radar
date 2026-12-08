@@ -1,8 +1,8 @@
-# New matching jobs, 2026-12-07
+# New matching jobs, 2026-12-08
 
 4 new jobs across 66 companies (11 feeds not found).
 
-- **Betterment**: [Senior Firm Operations Manager, Security Operations](https://www.betterment.com/careers/current-openings/job?gh_jid=8394115&gh_jid=8394115) | Betterment HQ - New York City | $135,000-$160,000 | yrs n/a, Years not stated
-- **Perplexity**: [Customer Experience Operations Lead](https://jobs.ashbyhq.com/Perplexity/a4375bbf-5c7d-4b3d-ae70-4ff1a3f80fa5) | San Francisco (Remote) | $210,000-$270,000 | yrs n/a, Years not stated
-- **Chime**: [Program Manager, Dispute Experience](https://boards.greenhouse.io/chime/jobs/8967435002?gh_jid=8967435002) | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | $116,000-$160,000 | 6+ yrs, Referral or strong match
-- **Datadog**: [Program Manager - Technical Solutions Enablement](https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593) | New York, New York, USA | $89,000-$118,000 | 3+ yrs, Meets years (below pay floor)
+- **Reddit**: [Program Manager, Learning Management Systems (LMS)](https://job-boards.greenhouse.io/reddit/jobs/8411902) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | $123,000-$172,000 | 5+ yrs, Apply if strong match
+- **OpenAI**: [GTM Strategy & Operations – Specialist Ops Manager](https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0) | San Francisco (Remote) | $239,000-$265,000 | 7+ yrs, Referral or strong match
+- **Stripe**: [GTM Program Manager, Pricing & Product Changes](https://stripe.com/jobs/search?gh_jid=8397979) | Remote US | pay not listed | 7+ yrs, Referral or strong match
+- **Robinhood**: [Financial Operations Manager](https://boards.greenhouse.io/robinhood/jobs/8164884?t=gh_src=&gh_jid=8164884) | Lake Mary, FL; New York, NY | $85,000-$130,000 | 5+ yrs, Apply if strong match (below pay floor)
