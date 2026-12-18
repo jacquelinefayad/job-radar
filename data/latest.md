@@ -1,9 +1,11 @@
-# New matching jobs, 2026-12-17
+# New matching jobs, 2026-12-18
 
-5 new jobs across 66 companies (11 feeds not found).
+7 new jobs across 66 companies (11 feeds not found).
 
-- **Affirm**: [Revenue Operations Lead (Compensation)](https://job-boards.greenhouse.io/affirm/jobs/8233606003) | Remote US | $115,000-$180,000 | 4+ yrs, Meets years
-- **DoorDash**: [Associate Manager, DashPass Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8496942) | San Francisco, CA; New York, NY; Seattle, WA; Miami, FL; Los Angeles, CA; Denver, CO; Washington, DC; Tempe, AZ; Chicago, IL | $105,000-$155,000 | 3+ yrs, Meets years
-- **DoorDash**: [Associate Manager, Integrations Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/8496954) | Atlanta, GA; New York, NY; San Francisco, CA; Phoenix, AZ | $105,000-$155,000 | 4+ yrs, Meets years
-- **Samsara**: [Applied Product Manager, AI Agents](https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071) | Remote - DC; Remote - NYC; Remote - SF Bay Area | $100,000-$168,000 | 1+ yrs, Meets years
-- **Datadog**: [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA | $70,000-$93,000 | 2+ yrs, Meets years (below pay floor)
+- **DoorDash**: [Associate Manager, Strategy & Operations - Catering Growth & Customer Experience (DoorDash for Business)](https://job-boards.greenhouse.io/doordashusa/jobs/8500183) | New York City, NY; San Francisco, CA | $105,000-$155,000 | 4+ yrs, Meets years
+- **Reddit**: [Senior Product Manager, Ads Ranking](https://job-boards.greenhouse.io/reddit/jobs/8316020) | Remote - United States | $190,000-$267,000 | 5+ yrs, Apply if strong match
+- **Toast**: [Senior Product Manager, Payments](https://careers.toasttab.com/jobs?gh_jid=8498938) | Remote - US | $125,000-$254,000 | 5+ yrs, Apply if strong match
+- **Anthropic**: [Program Manager, Security GRC](https://job-boards.greenhouse.io/anthropic/jobs/5513317008) | San Francisco, CA | New York City, NY | $255,000-$270,000 | yrs n/a, Years not stated
+- **Anthropic**: [Incentive Operations Manager](https://job-boards.greenhouse.io/anthropic/jobs/5491596008) | San Francisco, CA | New York City, NY | $210,000-$270,000 | 6+ yrs, Referral or strong match
+- **Instacart**: [Senior Product Manager - Order Quality](https://instacart.careers/job/?gh_jid=8499294) | United States - Remote | $184,000-$233,000 | 6+ yrs, Referral or strong match
+- **Twilio**: [Senior Program Manager - Disaster Recovery](https://job-boards.greenhouse.io/twilio/jobs/8494787) | Remote - US | $119,000-$175,000 | 7+ yrs, Referral or strong match
