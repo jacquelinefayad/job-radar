@@ -1,4 +1,4 @@
-# New matching jobs, 2026-12-27
+# New matching jobs, 2026-12-28
 
 0 new jobs across 66 companies (11 feeds not found).
 
